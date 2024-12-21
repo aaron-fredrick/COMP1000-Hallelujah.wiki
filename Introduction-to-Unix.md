@@ -117,8 +117,8 @@ In the next sections, we’ll dive deeper into **Unix commands**, and **the Unix
 
 ### **Next Steps** 🔥
 
-- [[Learn Unix Shell Basics](https://chatgpt.com/c/6766d1a8-e510-8005-85ce-e90859902b9f#)](#)
-- [[Advanced File System Management](https://chatgpt.com/c/6766d1a8-e510-8005-85ce-e90859902b9f#)](#)
-- [[Working with Processes and System Calls](https://chatgpt.com/c/6766d1a8-e510-8005-85ce-e90859902b9f#)](#)
+- [Learn Unix Shell Basics](/Unix/Shell-Basics.md)
+- [Advanced File System Management](/Unix/Adcanced-File-Management.md)
+- [Working with Processes and System Calls](/Unix/Processes-and-Sys-Calls.md)
   
 Feel free to explore the sections above to deepen your Unix knowledge and become an expert in no time!
