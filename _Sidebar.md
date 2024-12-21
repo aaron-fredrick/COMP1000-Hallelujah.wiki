@@ -4,7 +4,7 @@
 - [Home](./)
 - [Introduction to Unix](/Introduction-to-Unix.md)
 - [Introduction to C](/Introduction-to-C.md)
-- [Basic C](/Basic-C)
+- [Basic C](/Basic-C.md)
 - [Advanced C](/Advanced-C.md)
 
 ## 📚 Extras
