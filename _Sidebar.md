@@ -2,10 +2,10 @@
 
 ## 🏠 Main Topics
 - [Home](./)
-- [Introduction to Unix](/Introduction-to-Unix.md)
-- [Introduction to C](/Introduction-to-C.md)
-- [Basic C](/Basic-C.md)
-- [Advanced C](/Advanced-C.md)
+- [Introduction to Unix](./Introduction-to-Unix.md)
+- [Introduction to C](./Introduction-to-C.md)
+- [Basic C](./Basic-C.md)
+- [Advanced C](./Advanced-C.md)
 
 ## 📚 Extras
 - [Unix Shell Basics](/Unix/Shell-Basics.md)
