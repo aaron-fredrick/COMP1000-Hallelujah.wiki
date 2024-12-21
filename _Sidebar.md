@@ -2,7 +2,7 @@
 
 ## 🏠 Main Topics
 - [Home](https://github.com/TodoLodo/COMP1000-Hallelujah/wiki/)
-- [Introduction to Unix](https://github.com/TodoLodo/COMP1000-Hallelujah/wiki/Introduction-to-Unix)
+- [Introduction to Unix](/TodoLodo/COMP1000-Hallelujah/wiki/Introduction-to-Unix)
 - [Introduction to C](https://github.com/TodoLodo/COMP1000-Hallelujah/wiki/Introduction-to-C)
 - [Basic C](https://github.com/TodoLodo/COMP1000-Hallelujah/wiki/Basic-C)
 - [Advanced C](https://github.com/TodoLodo/COMP1000-Hallelujah/wiki/Advanced-C)
